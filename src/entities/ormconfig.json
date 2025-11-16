@@ -1,0 +1,13 @@
+[
+  {
+    "name": "default",
+    "type": "mssql",
+    "host": "lmark.vieclamlamdong.vn",
+    "port": 1433,
+    "username": "sa_lamdong",
+    "password": "Datviet@924789#",
+    "database": "",
+    "synchronize": false,
+    "entities": ["entities/*.js"]
+  }
+]
